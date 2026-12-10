@@ -98,21 +98,27 @@ REFRESH_JWT_SECRET=your_refresh_secret
 
 ### Authentication Routes
 
+## Authentication API Endpoints
+
 | Method | Endpoint | Description |
 |---|---|---|
-| POST | /register | Register a new user |
-| POST | /login | Login user |
-| POST | /logout | Logout user |
+| POST | `/api/users/register` | Register a new user |
+| POST | `/api/users/login` | Login user |
+| POST | `/api/users/logout` | Logout user |
 
 ### Notes Routes
 
+## API Endpoints
+
 | Method | Endpoint | Description |
 |---|---|---|
-| POST | / | Create a new note |
-| GET | / | Get all user notes |
-| GET | /:id | Get a single note |
-| PUT | /edit/:id | Update a note |
-| DELETE | /deletenote/:id | Delete a note |
+| POST | `/api/notes/create` | Create a new note |
+| GET | `/api/notes/getAll` | Get all user notes |
+| GET | `/api/notes/getOne/:notesId` | Get a single note |
+| PUT | `/api/notes/edit/:notesId` | Update a note |
+| DELETE | `/api/notes/deletenote/:notesId` | Delete a note |
+
+**Authentication:** All endpoints require JWT authentication.
 
 
 Notes_App/
